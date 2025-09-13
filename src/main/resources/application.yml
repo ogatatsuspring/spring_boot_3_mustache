@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: spring_boot_3_mustache
+  mustache:
+    servlet:
+      cache: false
+    prefix: classpath:/templates/
+    suffix: .html

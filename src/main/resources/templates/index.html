@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8"/>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <title>MustachSample</title>
+  </head>
+  <body class="container">
+	<h1 class="display-4 mb-4">Hello page</h1>
+	<p>{{msg}}</p>
+	<p>{{{msg}}}</p>
+	<hr/>
+	<pre>{{html}}</pre>
+	<hr/>
+	<pre>{{{html}}}</pre>
+	<hr/>
+	<h6>※flagの状態: {{flag}}</h6>
+	{{#flag}}
+	  <p class="alert alert-primary">{{msg2}}</p>
+	{{/flag}}
+	{{^flag}}
+	  <p>no message...</p>
+	{{/flag}}
+	<hr/>
+	<ul>
+      {{#data}}
+	    <li>{{.}}</li>
+      {{/data}}
+	</ul>
+	<hr/>
+	<ul>
+      {{#data}}
+	    <li><b>{{name}}</b>[{{age}}]</li>
+      {{/data}}
+	</ul>
+	<hr/>
+	{{#fn}}
+	  <h6>{{title}}</h6>
+	  <p>{{msg3}}</p>
+    {{/fn}}
+	<hr/>
+  </body>
+</html>
